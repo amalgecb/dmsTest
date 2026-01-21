@@ -59,14 +59,7 @@
 
 <script>
     document.querySelector('.btn-submit').addEventListener('click', function() {
-        if (window.opener && !window.opener.closed) {
-            // IDs of the divs that were hidden in the parent window
-            var hiddenDivs = '#fd_div,#condition_div,#gst_div,#pan_div,#indimnity_div,#cust_intr_div,#submit_div,#advPayandBranch,#fd_sec_submit_div,#ddfs_sec_submit_div,#partial_sec_submit_div';
-            
-            if (window.opener.$) {
-                window.opener.$(hiddenDivs).show();
-            }
-        }
+        
         window.close();
     });
 </script>
